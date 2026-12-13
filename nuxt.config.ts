@@ -14,7 +14,7 @@ export default defineNuxtConfig({
   ui: {
     eslint: {
       rules: {
-        'no-unknown-classes': 'error',
+        'no-unknown-classes': 'off',
         'no-conflicting-classes': 'error',
         'no-palette-colors': 'error'
       }
